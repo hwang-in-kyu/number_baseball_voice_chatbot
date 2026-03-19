@@ -6,7 +6,8 @@
 사용자는 마이크로 숫자를 말하고,
 AI는 결과를 계산한 뒤 음성으로 응답합니다.
 
-<img width="586" height="858" alt="image" src="https://github.com/user-attachments/assets/4d75686a-fa55-4056-8bef-3a9aab97d38d" />
+<img width="578" height="869" alt="image" src="https://github.com/user-attachments/assets/a1fc42bd-bbe1-4aed-96b0-8a9deda182c1" />
+
 
 ---
 
